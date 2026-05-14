@@ -1,0 +1,7 @@
+category,product_id,product_name,brand,order_count,quantity_sold,gross_revenue,refund_amount,net_revenue_after_refunds,avg_unit_price
+Electronics,31,JBL Gaming Console Basic 2,JBL,87,241.0,369316.44,936.83,368379.61,1532.43
+Home,98,Bosch Dining Chair 2024 2,Bosch,77,224.0,194839.11,5256.76,189582.35,869.82
+Sports,126,Decathlon Bike Helmet Lite 3,Decathlon,83,248.0,110317.65,262.37,110055.28,444.83
+Clothing,74,Levi's Raincoat 2024 1,Levi's,64,211.0,63852.15,726.12,63126.03,302.62
+Beauty,155,Oral-B Electric Toothbrush 2024 2,Oral-B,80,261.0,52364.69,0.0,52364.69,200.63
+Unknown,9015,Unknown product,Unknown,13,41.0,11214.03,0.0,11214.03,273.51

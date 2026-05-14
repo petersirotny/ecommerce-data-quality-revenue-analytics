@@ -1,0 +1,211 @@
+product_id,product_name,category,brand,order_count,quantity_sold,gross_revenue,refund_amount,net_revenue_after_refunds,avg_unit_price
+31,JBL Gaming Console Basic 2,Electronics,JBL,87,241.0,369316.44,936.83,368379.61,1532.43
+13,Bosch Mouse Air 2,Electronics,Bosch,62,201.0,323883.09,2389.19,321493.9,1611.36
+21,Bose Router Sport 1,Electronics,Bose,86,236.0,335678.03,14953.37,320724.66,1422.36
+34,Dell Microphone Lite,Electronics,Dell,77,243.0,294574.64,0.0,294574.64,1212.24
+19,Bosch Camera Basic,Electronics,Bosch,71,218.0,288789.99,0.0,288789.99,1324.72
+10,Epson Keyboard Plus 1,Electronics,Epson,59,181.0,275928.27,977.65,274950.62,1524.47
+23,Epson Router Air 3,Electronics,Epson,78,225.0,268147.62,3998.66,264148.96,1191.77
+40,Philips Graphics Tablet Premium 2,Electronics,Philips,67,217.0,268332.54,4657.14,263675.4,1236.56
+33,Anker Webcam Air 2,Electronics,Anker,65,188.0,267081.14,8369.33,258711.81,1420.64
+45,Bosch Smart Home Hub Plus 2,Electronics,Bosch,59,170.0,248079.61,0.0,248079.61,1459.29
+1,Lenovo Smartphone Basic 1,Electronics,Lenovo,65,205.0,245051.37,0.0,245051.37,1195.37
+6,Xiaomi Tablet Basic 2,Electronics,Xiaomi,66,197.0,244929.57,979.48,243950.09,1243.3
+39,Logitech Graphics Tablet Air 1,Electronics,Logitech,91,269.0,235687.11,0.0,235687.11,876.16
+11,Epson Keyboard Air 2,Electronics,Epson,60,170.0,231747.97,1805.51,229942.46,1363.22
+2,Dell Smartphone Plus 2,Electronics,Dell,65,211.0,234428.29,4778.4,229649.89,1111.03
+4,Bosch Laptop Premium,Electronics,Bosch,79,227.0,223773.28,4930.89,218842.39,985.79
+20,Philips Printer 2024,Electronics,Philips,57,153.0,217651.16,6427.44,211223.72,1422.56
+29,DJI USB-C Hub Plus,Electronics,DJI,67,192.0,208345.07,0.0,208345.07,1085.13
+26,Lenovo External SSD Pro 3,Electronics,Lenovo,71,207.0,208517.2,3435.13,205082.07,1007.33
+12,Brother Mouse Max 1,Electronics,Brother,54,174.0,197390.81,0.0,197390.81,1134.43
+98,Bosch Dining Chair 2024 2,Home,Bosch,77,224.0,194839.11,5256.76,189582.35,869.82
+16,Anker Smart Watch Plus 1,Electronics,Anker,68,186.0,177803.69,1860.5,175943.19,955.93
+87,Russell Hobbs Vacuum Cleaner Premium 1,Home,Russell Hobbs,81,222.0,173317.13,1683.78,171633.35,780.71
+41,Microsoft Graphics Tablet Air 3,Electronics,Microsoft,78,259.0,172205.18,4193.48,168011.7,664.88
+95,Xiaomi Bookshelf Plus 1,Home,Xiaomi,60,193.0,164922.58,947.61,163974.97,854.52
+32,Nikon Webcam Pro 1,Electronics,Nikon,70,198.0,162145.16,0.0,162145.16,818.91
+116,Tefal Rice Cooker Sport,Home,Tefal,68,206.0,162562.99,692.16,161870.83,789.14
+3,Sony Smartphone 2024 3,Electronics,Sony,76,229.0,158833.8,1100.72,157733.08,693.6
+102,Sencor Pillow Premium,Home,Sencor,83,252.0,154295.25,930.29,153364.96,612.28
+88,JYSK Vacuum Cleaner Pro 2,Home,JYSK,65,183.0,152907.88,0.0,152907.88,835.56
+90,Krups Blender Sport 1,Home,Krups,71,219.0,157766.39,6321.3,151445.09,720.39
+100,Nespresso Mattress 2024 1,Home,Nespresso,59,173.0,151064.41,855.78,150208.63,873.2
+115,IKEA Kitchen Scale Max,Home,IKEA,56,168.0,147271.56,0.0,147271.56,876.62
+92,Philips Blender Sport 3,Home,Philips,68,186.0,145550.66,718.48,144832.18,782.53
+42,JBL Portable Projector Premium 1,Electronics,JBL,64,197.0,144639.11,0.0,144639.11,734.21
+8,Lenovo Monitor Plus 1,Electronics,Lenovo,77,227.0,144355.52,1574.45,142781.07,635.93
+35,Apple Drone 2024 1,Electronics,Apple,79,254.0,138828.85,0.0,138828.85,546.57
+84,Sencor Office Chair Basic,Home,Sencor,64,183.0,137798.15,0.0,137798.15,753.0
+5,Anker Tablet Premium 1,Electronics,Anker,63,198.0,134503.86,0.0,134503.86,679.31
+14,Acer Headphones Air,Electronics,Acer,65,185.0,136375.94,3065.64,133310.3,737.17
+9,Garmin Monitor 2024 2,Electronics,Garmin,89,302.0,130699.03,2412.75,128286.28,432.78
+27,TP-Link Power Bank Plus 1,Electronics,TP-Link,73,201.0,128261.02,1791.85,126469.17,638.11
+104,Kondela Bed Sheets Lite 2,Home,Kondela,73,225.0,126735.59,2314.29,124421.3,563.27
+89,Russell Hobbs Air Purifier Pro,Home,Russell Hobbs,55,156.0,124352.52,0.0,124352.52,797.13
+107,Kondela Wall Clock Sport 2,Home,Kondela,65,197.0,121404.84,0.0,121404.84,616.27
+126,Decathlon Bike Helmet Lite 3,Sports,Decathlon,83,248.0,110317.65,262.37,110055.28,444.83
+86,Krups Coffee Machine Max,Home,Krups,63,180.0,110480.99,1974.89,108506.1,613.78
+113,Kondela Standing Desk 2025 3,Home,Kondela,61,187.0,105797.75,774.47,105023.28,565.76
+105,Philips Bed Sheets Air 3,Home,Philips,78,232.0,107636.83,3934.69,103702.14,463.95
+94,Dyson Electric Kettle Basic,Home,Dyson,59,172.0,102514.36,1259.41,101254.95,596.01
+112,Russell Hobbs Standing Desk Pro 2,Home,Russell Hobbs,58,175.0,103398.98,2321.24,101077.74,590.85
+106,Nespresso Wall Clock Air 1,Home,Nespresso,59,188.0,92539.1,800.47,91738.63,492.23
+7,Asus Tablet Lite 3,Electronics,Asus,63,193.0,90508.48,0.0,90508.48,468.96
+99,Philips Dining Chair 2024 3,Home,Philips,71,230.0,90111.02,0.0,90111.02,391.79
+46,Sony Smart Home Hub Premium 3,Electronics,Sony,73,237.0,91983.45,2116.56,89866.89,388.12
+146,Fitbit Skipping Rope Pro 3,Sports,Fitbit,69,185.0,89118.11,379.08,88739.03,481.72
+142,Adidas Running Watch Basic 2,Sports,Adidas,68,195.0,91250.54,3514.26,87736.28,467.95
+144,Fitbit Skipping Rope 2024 1,Sports,Fitbit,69,194.0,89667.45,1982.12,87685.33,462.2
+111,Dyson Standing Desk Premium 1,Home,Dyson,67,200.0,85991.28,0.0,85991.28,429.96
+132,Uvex Resistance Bands Premium 3,Sports,Uvex,73,235.0,86666.35,1709.12,84957.23,368.79
+18,Anker Smart Watch Premium 3,Electronics,Anker,78,235.0,85754.32,1406.84,84347.48,364.91
+135,Bell Protein Shaker Pro 3,Sports,Bell,65,200.0,85581.07,1985.88,83595.19,427.91
+28,JBL Power Bank Premium 2,Electronics,JBL,69,204.0,83089.71,471.53,82618.18,407.3
+140,Uvex Sleeping Bag Air 2,Sports,Uvex,60,198.0,83326.52,1470.95,81855.57,420.84
+139,Decathlon Sleeping Bag Lite 1,Sports,Decathlon,68,211.0,82312.92,1418.83,80894.09,390.11
+122,Suunto Fitness Tracker Sport 2,Sports,Suunto,64,195.0,80521.92,305.81,80216.11,412.93
+118,Nike Yoga Mat Plus 2,Sports,Nike,73,202.0,80094.84,398.68,79696.16,396.51
+93,Dyson Toaster Classic,Home,Dyson,79,252.0,78740.83,1601.78,77139.05,312.46
+125,Husky Bike Helmet Plus 2,Sports,Husky,71,214.0,78309.51,1469.63,76839.88,365.93
+148,Babolat Swim Goggles Plus 1,Sports,Babolat,84,250.0,75890.27,1339.89,74550.38,303.56
+24,Acer External SSD Lite 1,Electronics,Acer,64,185.0,69943.1,0.0,69943.1,378.07
+136,Nike Hiking Poles Sport 1,Sports,Nike,74,224.0,69393.29,0.0,69393.29,309.79
+147,Reebok Cycling Gloves 2024,Sports,Reebok,64,202.0,68187.88,0.0,68187.88,337.56
+15,Garmin Bluetooth Speaker Lite,Electronics,Garmin,62,188.0,68548.05,545.8,68002.25,364.62
+121,Decathlon Fitness Tracker Classic 1,Sports,Decathlon,78,225.0,66875.37,0.0,66875.37,297.22
+120,Husky Dumbbell Set Pro,Sports,Husky,60,167.0,67080.59,1536.29,65544.3,401.68
+36,Garmin Drone Air 2,Electronics,Garmin,59,163.0,64964.25,1461.21,63503.04,398.55
+110,JYSK Storage Box 2025 3,Home,JYSK,75,210.0,63489.62,188.99,63300.63,302.33
+96,Kondela Bookshelf Premium 2,Home,Kondela,60,166.0,64375.61,1219.52,63156.09,387.8
+74,Levi's Raincoat 2024 1,Clothing,Levi's,64,211.0,63852.15,726.12,63126.03,302.62
+149,Head Swim Goggles Plus 2,Sports,Head,62,177.0,62535.24,338.95,62196.29,353.31
+76,Converse Raincoat Plus 3,Clothing,Converse,73,229.0,63682.36,1902.14,61780.22,278.09
+108,JYSK Storage Box Air 1,Home,JYSK,59,166.0,62281.91,754.14,61527.77,375.19
+131,Giro Resistance Bands Air 2,Sports,Giro,58,160.0,60903.65,648.62,60255.03,380.65
+56,Nike Running Shoes Plus 2,Clothing,Nike,74,221.0,60516.42,1937.14,58579.28,273.83
+127,Head Tennis Racket Sport,Sports,Head,56,165.0,58111.95,0.0,58111.95,352.19
+103,Kondela Bed Sheets Max 1,Home,Kondela,55,165.0,56142.72,0.0,56142.72,340.26
+72,Puma Socks Pack Lite 1,Clothing,Puma,75,208.0,56008.61,197.65,55810.96,269.27
+17,Nintendo Smart Watch Max 2,Electronics,Nintendo,62,200.0,55296.97,288.15,55008.82,276.48
+124,Yonex Bike Helmet Premium 1,Sports,Yonex,70,219.0,54064.01,215.41,53848.6,246.87
+65,Adidas Sports Bra 2025 1,Clothing,Adidas,68,208.0,54319.15,514.08,53805.07,261.15
+101,JYSK Mattress Max 2,Home,JYSK,72,229.0,54395.96,1178.59,53217.37,237.54
+155,Oral-B Electric Toothbrush 2024 2,Beauty,Oral-B,80,261.0,52364.69,0.0,52364.69,200.63
+91,Russell Hobbs Blender Max 2,Home,Russell Hobbs,74,205.0,51037.96,0.0,51037.96,248.97
+123,Wilson Fitness Tracker Classic 3,Sports,Wilson,68,222.0,50165.27,183.56,49981.71,225.97
+68,Levi's Dress Max 1,Clothing,Levi's,73,234.0,48571.65,712.79,47858.86,207.57
+152,Armani Face Cream Basic 3,Beauty,Armani,73,223.0,47498.44,0.0,47498.44,213.0
+22,Dell Router Air 2,Electronics,Dell,66,196.0,49111.84,1623.02,47488.82,250.57
+75,Champion Raincoat Basic 2,Clothing,Champion,71,226.0,46350.17,146.29,46203.88,205.09
+150,CeraVe Face Cream 2024 1,Beauty,CeraVe,79,229.0,46022.76,405.8,45616.96,200.97
+38,Epson E-reader Pro,Electronics,Epson,73,211.0,46820.38,1496.35,45324.03,221.9
+81,Nike Gloves Lite,Clothing,Nike,57,188.0,44284.55,224.95,44059.6,235.56
+48,Tommy Hilfiger Hoodie Max 1,Clothing,Tommy Hilfiger,67,185.0,43925.87,0.0,43925.87,237.44
+157,Armani Perfume Max 1,Beauty,Armani,72,214.0,43122.43,172.29,42950.14,201.51
+47,Champion T-Shirt Pro,Clothing,Champion,69,196.0,43252.12,888.24,42363.88,220.67
+109,DeLonghi Storage Box Air 2,Home,DeLonghi,71,217.0,42803.34,1002.03,41801.31,197.25
+117,Bell Yoga Mat Classic 1,Sports,Bell,64,205.0,42185.09,959.81,41225.28,205.78
+30,Anker Gaming Console Lite 1,Electronics,Anker,68,199.0,39937.53,0.0,39937.53,200.69
+25,Nikon External SSD Classic 2,Electronics,Nikon,85,243.0,39903.33,120.03,39783.3,164.21
+114,Kondela Sofa Cover Air,Home,Kondela,68,182.0,39385.35,0.0,39385.35,216.4
+129,Babolat Gym Bag Sport,Sports,Babolat,70,200.0,38937.12,803.24,38133.88,194.69
+158,L'Oréal Perfume Max 2,Beauty,L'Oréal,73,210.0,38498.86,650.25,37848.61,183.33
+166,Remington Sunscreen Air 3,Beauty,Remington,67,225.0,37152.92,1090.97,36061.95,165.12
+153,Versace Hair Dryer Lite,Beauty,Versace,74,224.0,35906.29,359.82,35546.47,160.3
+130,Nike Resistance Bands 2024 1,Sports,Nike,60,177.0,35226.9,0.0,35226.9,199.02
+164,Eucerin Sunscreen 2025 1,Beauty,Eucerin,66,208.0,36558.45,1401.15,35157.3,175.76
+168,Armani Body Lotion Lite 2,Beauty,Armani,64,199.0,35056.07,0.0,35056.07,176.16
+80,Nike Shorts Plus 2,Clothing,Nike,61,188.0,36526.61,1476.56,35050.05,194.29
+55,Adidas Running Shoes Basic 1,Clothing,Adidas,63,177.0,34906.94,550.43,34356.51,197.21
+37,Brother Drone Plus 3,Electronics,Brother,74,219.0,34390.46,338.07,34052.39,157.03
+128,Uvex Football Ball Sport,Sports,Uvex,78,205.0,34944.06,893.29,34050.77,170.46
+66,Vans Sports Bra Max 2,Clothing,Vans,61,192.0,34072.41,1007.28,33065.13,177.46
+82,Puma Scarf Classic 1,Clothing,Puma,63,193.0,32565.18,107.49,32457.69,168.73
+67,Adidas Sports Bra Sport 3,Clothing,Adidas,58,168.0,34263.75,2077.28,32186.47,203.95
+57,Puma Running Shoes Sport 3,Clothing,Puma,69,212.0,32584.79,731.17,31853.62,153.7
+54,UrbanStyle Jeans Plus,Clothing,UrbanStyle,83,238.0,33119.89,1473.68,31646.21,139.16
+63,Vans Cap Classic,Clothing,Vans,77,211.0,31546.35,108.41,31437.94,149.51
+161,Armani Shampoo Air 3,Beauty,Armani,60,150.0,31976.22,549.34,31426.88,213.17
+162,Vichy Beard Trimmer Basic 1,Beauty,Vichy,78,234.0,30470.12,512.42,29957.7,130.21
+137,Garmin Hiking Poles 2025 2,Sports,Garmin,44,133.0,29341.63,1723.2,27618.43,220.61
+60,Asics Backpack Premium 1,Clothing,Asics,51,137.0,27558.0,0.0,27558.0,201.15
+134,Nike Protein Shaker Sport 2,Sports,Nike,60,163.0,28146.36,1192.36,26954.0,172.68
+58,Nike Sneakers Pro 1,Clothing,Nike,73,232.0,27041.3,141.92,26899.38,116.56
+53,Tommy Hilfiger Winter Jacket Pro 3,Clothing,Tommy Hilfiger,71,212.0,27482.02,704.87,26777.15,129.63
+167,The Ordinary Body Lotion Lite 1,Beauty,The Ordinary,76,248.0,26818.88,496.43,26322.45,108.14
+50,Columbia Hoodie Sport 3,Clothing,Columbia,61,177.0,26279.14,115.06,26164.08,148.47
+156,Eucerin Electric Toothbrush Classic 3,Beauty,Eucerin,76,234.0,25797.37,341.26,25456.11,110.25
+175,CeraVe Nail Kit Basic 2,Beauty,CeraVe,60,180.0,25713.83,258.44,25455.39,142.85
+174,Braun Nail Kit Pro 1,Beauty,Braun,54,166.0,25806.94,433.5,25373.44,155.46
+44,Bosch Smart Home Hub Basic 1,Electronics,Bosch,65,186.0,25665.63,345.28,25320.35,137.99
+97,Krups Dining Chair Basic 1,Home,Krups,68,206.0,24369.25,262.19,24107.06,118.3
+133,Head Protein Shaker Classic 1,Sports,Head,70,205.0,24402.19,347.82,24054.37,119.04
+138,Wilson Hiking Poles Basic 3,Sports,Wilson,71,167.0,23201.4,524.64,22676.76,138.93
+163,Remington Beard Trimmer Sport 2,Beauty,Remington,59,182.0,22548.72,0.0,22548.72,123.89
+180,Remington Cleanser Premium 2,Beauty,Remington,77,227.0,21777.95,1128.45,20649.5,95.94
+141,Adidas Running Watch Lite 1,Sports,Adidas,59,174.0,21197.81,600.5,20597.31,121.83
+177,CeraVe Aftershave Plus 1,Beauty,CeraVe,62,194.0,20065.82,580.98,19484.84,103.43
+79,Champion Shorts Classic 1,Clothing,Champion,77,236.0,19460.15,161.16,19298.99,82.46
+145,Yonex Skipping Rope Lite 2,Sports,Yonex,74,226.0,19680.51,829.88,18850.63,87.08
+61,UnderArmour Backpack Air 2,Clothing,UnderArmour,77,247.0,18309.51,654.36,17655.15,74.13
+165,Nivea Sunscreen Plus 2,Beauty,Nivea,72,219.0,17309.36,158.36,17151.0,79.04
+59,Levi's Sneakers Classic 2,Clothing,Levi's,63,180.0,16875.53,90.49,16785.04,93.75
+173,Vichy Hair Straightener Pro,Beauty,Vichy,76,232.0,17460.24,752.62,16707.62,75.26
+52,The North Face Winter Jacket Plus 2,Clothing,The North Face,65,201.0,16264.37,279.0,15985.37,80.92
+171,The Ordinary Skin Serum 2024 1,Beauty,The Ordinary,75,205.0,15503.81,223.0,15280.81,75.63
+143,Nike Running Watch 2024 3,Sports,Nike,59,179.0,14891.95,450.91,14441.04,83.2
+43,Sony Portable Projector Lite 2,Electronics,Sony,76,237.0,13928.44,56.01,13872.43,58.77
+78,New Balance Formal Shirt Lite,Clothing,New Balance,66,200.0,13683.52,364.93,13318.59,68.42
+172,Rowenta Skin Serum Air 2,Beauty,Rowenta,76,217.0,13347.18,80.66,13266.52,61.51
+151,Versace Face Cream 2025 2,Beauty,Versace,42,137.0,12864.48,276.03,12588.45,93.9
+77,Adidas Polo Shirt Premium,Clothing,Adidas,83,232.0,12422.0,105.04,12316.96,53.54
+170,Vichy Makeup Kit Pro,Beauty,Vichy,75,226.0,12079.0,37.66,12041.34,53.45
+160,Philips Shampoo Classic 2,Beauty,Philips,75,215.0,12066.32,89.3,11977.02,56.12
+9015,Unknown product,Unknown,Unknown,13,41.0,11214.03,0.0,11214.03,273.51
+85,Nespresso Desk Lamp Pro,Home,Nespresso,75,218.0,11093.93,185.49,10908.44,50.89
+154,Dyson Electric Toothbrush Sport 1,Beauty,Dyson,74,220.0,10657.5,66.41,10591.09,48.44
+73,The North Face Socks Pack Air 2,Clothing,The North Face,68,192.0,10424.82,0.0,10424.82,54.3
+176,L'Oréal Nail Kit Lite 3,Beauty,L'Oréal,71,215.0,10234.51,137.51,10097.0,47.6
+69,Levi's Dress Sport 2,Clothing,Levi's,76,220.0,10256.17,256.91,9999.26,46.62
+178,La Roche-Posay Aftershave Pro 2,Beauty,La Roche-Posay,85,239.0,9938.95,159.56,9779.39,41.59
+9030,Unknown product,Unknown,Unknown,13,48.0,9271.5,0.0,9271.5,193.16
+49,UnderArmour Hoodie Plus 2,Clothing,UnderArmour,64,190.0,7263.47,0.0,7263.47,38.23
+71,Vans Leather Belt Plus 2,Clothing,Vans,71,224.0,7061.55,0.0,7061.55,31.52
+9020,Unknown product,Unknown,Unknown,16,39.0,7070.99,105.98,6965.01,181.31
+119,Suunto Yoga Mat Classic 3,Sports,Suunto,74,214.0,6913.38,23.36,6890.02,32.31
+9003,Unknown product,Unknown,Unknown,10,29.0,6860.5,0.0,6860.5,236.57
+9023,Unknown product,Unknown,Unknown,7,24.0,6647.42,0.0,6647.42,276.98
+169,Oral-B Body Lotion Max 3,Beauty,Oral-B,63,193.0,6557.47,47.51,6509.96,33.98
+9025,Unknown product,Unknown,Unknown,10,28.0,6494.37,0.0,6494.37,231.94
+9021,Unknown product,Unknown,Unknown,11,29.0,6417.69,0.0,6417.69,221.3
+51,Converse Winter Jacket 2025 1,Clothing,Converse,54,170.0,6471.61,59.44,6412.17,38.07
+179,Bioderma Cleanser Max 1,Beauty,Bioderma,57,179.0,6046.22,39.09,6007.13,33.78
+83,Nike Scarf Plus 2,Clothing,Nike,61,188.0,5956.57,29.54,5927.03,31.68
+62,New Balance Backpack Premium 3,Clothing,New Balance,70,220.0,5846.98,140.06,5706.92,26.58
+9011,Unknown product,Unknown,Unknown,8,21.0,5451.6,0.0,5451.6,259.6
+9024,Unknown product,Unknown,Unknown,8,26.0,5065.0,0.0,5065.0,194.81
+9029,Unknown product,Unknown,Unknown,8,27.0,4957.82,0.0,4957.82,183.62
+9028,Unknown product,Unknown,Unknown,6,23.0,4785.39,0.0,4785.39,208.06
+9004,Unknown product,Unknown,Unknown,9,27.0,4783.66,0.0,4783.66,177.17
+9016,Unknown product,Unknown,Unknown,9,23.0,4723.81,0.0,4723.81,205.38
+9010,Unknown product,Unknown,Unknown,8,27.0,4718.26,0.0,4718.26,174.75
+64,Nike Sweatpants Premium,Clothing,Nike,55,140.0,4625.76,122.98,4502.78,33.04
+9019,Unknown product,Unknown,Unknown,7,21.0,5511.35,1327.03,4184.32,262.45
+9007,Unknown product,Unknown,Unknown,7,19.0,3984.7,0.0,3984.7,209.72
+9008,Unknown product,Unknown,Unknown,5,15.0,3942.05,0.0,3942.05,262.8
+9026,Unknown product,Unknown,Unknown,5,23.0,3897.79,0.0,3897.79,169.47
+9012,Unknown product,Unknown,Unknown,6,26.0,3741.13,0.0,3741.13,143.89
+9022,Unknown product,Unknown,Unknown,6,20.0,3583.4,130.69,3452.71,179.17
+70,The North Face Leather Belt Plus 1,Clothing,The North Face,85,261.0,3355.18,8.32,3346.86,12.86
+9001,Unknown product,Unknown,Unknown,7,16.0,3281.09,0.0,3281.09,205.07
+9027,Unknown product,Unknown,Unknown,4,17.0,3197.51,0.0,3197.51,188.09
+9018,Unknown product,Unknown,Unknown,6,18.0,3170.75,0.0,3170.75,176.15
+9013,Unknown product,Unknown,Unknown,7,14.0,2875.23,141.81,2733.42,205.37
+9009,Unknown product,Unknown,Unknown,5,15.0,2937.4,254.2,2683.2,195.83
+9017,Unknown product,Unknown,Unknown,4,11.0,2297.79,0.0,2297.79,208.89
+9006,Unknown product,Unknown,Unknown,6,12.0,2259.49,0.0,2259.49,188.29
+159,Dior Shampoo Lite 1,Beauty,Dior,57,177.0,2161.2,13.38,2147.82,12.21
+9002,Unknown product,Unknown,Unknown,6,12.0,1443.99,0.0,1443.99,120.33
+9014,Unknown product,Unknown,Unknown,2,6.0,1379.34,0.0,1379.34,229.89
+9005,Unknown product,Unknown,Unknown,2,7.0,1166.25,0.0,1166.25,166.61
